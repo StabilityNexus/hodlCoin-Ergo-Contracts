@@ -63,7 +63,8 @@
         noRoundingError &&
         noDust &&
         threeEqualWithdrawalOutputs &&
-        hodlCoinsOut == hodlCoinsIn // amount of hodlERGs in the bank must stay the same
+        hodlCoinsOut == hodlCoinsIn && // amount of hodlERGs in the bank must stay the same
+        reserveDelta == 0 // ensure only the treasury amount can be taken from bank box
     } 
 
     val mintConditions = {
